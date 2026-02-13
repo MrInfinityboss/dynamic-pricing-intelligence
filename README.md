@@ -83,5 +83,10 @@ Generated pricing recommendation dataset containing:
 
 ---
 
+## Dashboard Preview
+![Dashboard](dashboard_preview.png)
+
+---
+
 ## Data Source
 Dataset obtained from Kaggle Retail Sales Dataset and used for educational and analytical purposes.
